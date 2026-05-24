@@ -1,0 +1,32 @@
+{
+  "scenarios": {
+    "A": {
+      "scenario": "A",
+      "description": "single byte flip without fixing CRC",
+      "detected_at_recovery": true,
+      "error": "CRC/length mismatch at offset 1100 with another frame following at 1210: mid-file corruption, not a torn tail"
+    },
+    "B": {
+      "scenario": "B",
+      "description": "byte flip + CRC fix; leaf_hash field is now stale",
+      "detected_at_recovery": true,
+      "error": "leaf-hash mismatch at seq=10: log has been tampered with outside the API"
+    },
+    "C": {
+      "scenario": "C",
+      "description": "byte flip + CRC fix + leaf_hash recomputed; tamper bypasses storage layer but is caught by verify() (stale receipt) and consistency proof",
+      "recovery_succeeded": true,
+      "verify_caught_tamper": true,
+      "verify_error": "receipt.leaf_hash does not match log",
+      "verify_checks_passed_before_failure": [
+        "record_read",
+        "leaf_hash_recompute"
+      ],
+      "consistency_proof_caught_tamper": true,
+      "pre_head_size": 20,
+      "pre_head_root_hex": "814a196df2d57e8e62ffd1000e818a8e2221c139706658b0b896e45424d19bb7",
+      "post_head_root_hex": "9a78f3f8871512aa6b139b6add1b7ac138922e6519229a5434bfbd479682db61"
+    }
+  },
+  "overall_pass": true
+}

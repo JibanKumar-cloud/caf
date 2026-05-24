@@ -1,0 +1,42 @@
+{
+  "config": {
+    "rate_target": 500,
+    "duration_s": 60.0,
+    "workers": 16,
+    "payload_size_bytes": 256,
+    "p99_bound_ms": 100,
+    "audit_fsync_disabled": true
+  },
+  "host": {
+    "platform": "macOS-26.1-x86_64-i386-64bit",
+    "python": "3.9.7",
+    "cpu_count": 8
+  },
+  "result": {
+    "actual_duration_s": 60.002,
+    "accepted": 30000,
+    "rejected_backpressure": 0,
+    "errors": 0,
+    "achieved_rate_per_s": 500.0,
+    "latency_us": {
+      "min": 2885,
+      "p50": 6534,
+      "p75": 7801,
+      "p90": 9055,
+      "p95": 9738,
+      "p99": 11092,
+      "p99_9": 30415,
+      "max": 47785,
+      "mean": 6833
+    },
+    "latency_ms": {
+      "p50": 6.53,
+      "p99": 11.09,
+      "p99_9": 30.41
+    }
+  },
+  "pass_criteria": {
+    "p99_under_100ms": true,
+    "achieved_rate_within_10pct_of_target": true
+  }
+}

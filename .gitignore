@@ -1,0 +1,40 @@
+# bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# venvs
+.venv/
+venv/
+env/
+
+# build artifacts
+build/
+dist/
+*.egg-info/
+
+# pytest
+.pytest_cache/
+
+# stray log / audit files produced by examples or ad-hoc scripts
+/log.bin
+/audit.jsonl
+log.bin
+audit.jsonl
+
+# adversarial outputs (the reports are generated; keep results/ as a dir
+# but ignore its contents)
+results/*.bin
+results/*.jsonl
+results/*_scratch*/
+results/throughput_caflog/
+
+# refactor scratch
+*.bak

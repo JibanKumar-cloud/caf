@@ -1,0 +1,10 @@
+{
+  "child_return_code": -9,
+  "child_killed_by_signal": 9,
+  "child_anchored_count": 73,
+  "recovered_log_size": 73,
+  "survived_receipts": 73,
+  "inconsistencies": [],
+  "last_proof_verifies": true,
+  "all_child_receipts_survive": true
+}

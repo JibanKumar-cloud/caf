@@ -1,0 +1,71 @@
+{
+  "config": {
+    "n_workers": 50,
+    "anchors_per_worker": 60,
+    "n_duplicate_ids": 6,
+    "duplicate_submitters_per_id": 8,
+    "p99_bound_ms": 10000
+  },
+  "result": {
+    "duration_s": 1.281,
+    "final_tree_size": 2622,
+    "total_anchor_returns": 3000,
+    "unique_seq_nums_received": 2622,
+    "bp_rejections": 0,
+    "non_bp_errors": []
+  },
+  "checks": {
+    "linearizable": true,
+    "concurrent_duplicates_collapsed": true,
+    "duplicate_details": {
+      "dup-00": {
+        "submitter_count": 64,
+        "distinct_seq_nums": 1,
+        "distinct_leaf_hashes": 1,
+        "collapsed_ok": true
+      },
+      "dup-01": {
+        "submitter_count": 64,
+        "distinct_seq_nums": 1,
+        "distinct_leaf_hashes": 1,
+        "collapsed_ok": true
+      },
+      "dup-02": {
+        "submitter_count": 64,
+        "distinct_seq_nums": 1,
+        "distinct_leaf_hashes": 1,
+        "collapsed_ok": true
+      },
+      "dup-03": {
+        "submitter_count": 64,
+        "distinct_seq_nums": 1,
+        "distinct_leaf_hashes": 1,
+        "collapsed_ok": true
+      },
+      "dup-04": {
+        "submitter_count": 64,
+        "distinct_seq_nums": 1,
+        "distinct_leaf_hashes": 1,
+        "collapsed_ok": true
+      },
+      "dup-05": {
+        "submitter_count": 64,
+        "distinct_seq_nums": 1,
+        "distinct_leaf_hashes": 1,
+        "collapsed_ok": true
+      }
+    },
+    "fresh_inclusion_proofs_verify_against_final_head": true,
+    "fresh_proof_failures": [],
+    "at_anchor_inclusion_proofs_verify": true,
+    "at_anchor_failures": [],
+    "end_to_end_verify_passes": true,
+    "e2e_failures_sample": [],
+    "audit_log_complete": true,
+    "audit_event_counts": {
+      "anchor": 2622,
+      "verify": 40
+    }
+  },
+  "overall_pass": true
+}

@@ -1,0 +1,19 @@
+{
+  "config": {
+    "total_seconds": 50.0,
+    "old_head_captured_at_s": 10.0,
+    "rate_per_s": 50
+  },
+  "anchored": 2500,
+  "old_head_size": 500,
+  "new_head_legit_size": 2500,
+  "victim_seq": 250,
+  "old_head_root_hex": "ff1fdaac42ded66137940b15f6a7e7ca54f8dadd0c79372e3f63eb4b8e97079a",
+  "new_head_legit_root_hex": "8cb2072402f3456ffe65bab4be7d15a4cce5707cc462bbd2d31082062c90b296",
+  "new_head_tampered_root_hex": "bc1bd3a779f5cb0162e2b26a57d6fd8eba421c051d97aafcedbed5e5dbf7b495",
+  "consistency_proof_pre_tamper_verifies": true,
+  "reopen_after_tamper_succeeded": true,
+  "tampered_root_differs_from_legit_root": true,
+  "consistency_against_tampered_head_FAILS": true,
+  "fresh_proof_from_tampered_log_against_old_root_FAILS": true
+}
